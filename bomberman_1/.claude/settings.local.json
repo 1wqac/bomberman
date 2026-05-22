@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(mkdir -p \"c:/Users/CRAZYQ/Desktop/csnmb/src\")",
+      "Bash(cmake --version)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\CRAZYQ\\Desktop\\csnmb"
+    ]
+  }
+}

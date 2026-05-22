@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\bomberman.dir/objects.a
+D:\mingw64\bin\ar.exe qc CMakeFiles\bomberman.dir/objects.a @CMakeFiles\bomberman.dir\objects1.rsp
+D:\mingw64\bin\c++.exe -static -Wl,--whole-archive CMakeFiles\bomberman.dir/objects.a -Wl,--no-whole-archive -o bomberman.exe -Wl,--out-implib,libbomberman.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\bomberman.dir\linkLibs.rsp
